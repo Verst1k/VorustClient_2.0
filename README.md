@@ -6,7 +6,7 @@
 3. Скачай артефакт `vorust-client`, внутри будет jar.
 
 ## Сборка на ПК
-JDK 21 и Gradle 9.9.4: `gradle build`, jar появится в `build/libs/`.
+JDK 25 и Gradle 9.9.4: `gradle build`, jar появится в `build/libs/`.
 
 ## Установка
 Fabric Loader 0.20.1+ для 1.21.11 (в лаунчере с поддержкой Java Edition, например Zalith или Mojo).
