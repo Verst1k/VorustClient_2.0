@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "vorust",
+  "version": "${version}",
+  "name": "VorustClient",
+  "description": "ClickGUI, HUD and singleplayer modules",
+  "environment": "client",
+  "entrypoints": { "client": ["vorust.VorustClient"] },
+  "mixins": ["vorust.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
