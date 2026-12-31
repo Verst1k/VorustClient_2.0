@@ -5,7 +5,7 @@ import java.util.List;
 import net.minecraft.client.MinecraftClient;
 
 public class Module {
-    public enum Category { COMBAT("Combat"), MOVEMENT("Movement"), PLAYER("Player"), RENDER("Render"), HUD("HUD");
+    public enum Category { COMBAT("Combat"), MOVEMENT("Movement"), PLAYER("Player"), RENDER("Render"), HUD("HUD"), CLIENT("Client");
         public final String title;
         Category(String title) { this.title = title; }
     }
@@ -13,6 +13,10 @@ public class Module {
     public final String name;
     public final Category category;
     public final List<Setting> settings;
+    /** Russian description shown on the card. */
+    public String description = "";
+    /** False for a module that only holds settings. */
+    public boolean toggleable = true;
     /** Works only in a singleplayer world that is not opened to LAN. */
     public final boolean singleplayerOnly;
     private boolean enabled;
