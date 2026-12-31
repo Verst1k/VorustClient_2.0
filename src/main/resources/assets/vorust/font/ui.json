@@ -1,4 +1,4 @@
 {"providers": [
-  {"type": "ttf", "file": "vorust:inter.otf", "size": 9.0, "oversample": 4.0, "shift": [0.0, 0.5]},
+  {"type": "ttf", "file": "vorust:ui.ttf", "size": 9.0, "oversample": 4.0, "shift": [0.0, 0.5]},
   {"type": "reference", "id": "minecraft:default"}
 ]}
